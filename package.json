@@ -1,0 +1,12 @@
+{
+  "name": "pexels-proxy-api",
+  "version": "1.0.0",
+  "description": "Pexels Video API Proxy for Claude",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}

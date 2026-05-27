@@ -1,0 +1,15 @@
+{
+  "buildCommand": "npm install",
+  "outputDirectory": ".",
+  "framework": "other",
+  "env": {
+    "PEXELS_API_KEY": {
+      "description": "Your Pexels API key - get it from https://www.pexels.com/api/",
+      "required": true
+    },
+    "PEXELS_TOKEN": {
+      "description": "Security token for your API - make it something random like abc123xyz789",
+      "required": true
+    }
+  }
+}
